@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>Animal Sounds</title>
+<style>
+body{font:20px sans-serif;text-align:center;background:#dcebf7}
+#g{display:grid;grid-template-columns:repeat(auto-fill,110px);gap:12px;justify-content:center}
+button{font-size:48px;padding:12px;border:3px solid #123;border-radius:16px;background:#fff;cursor:pointer}
+button:active{transform:scale(.9)}
+</style>
+<h1>vaibha Sounds to use</h1>
+<div id=g></div>
+<script>
+[["🐶","1"],["🐱","2"],["🐮","3"],["🦆","4"],["🐑","5"],["🦁","6"]].map(([e,n])=>{
+b=document.createElement("button");b.textContent=e;b.title=n
+b.onclick=()=>new Audio(n+".mp3").play()
+g.append(b)})
+</script>
